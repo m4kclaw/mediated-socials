@@ -682,3 +682,58 @@ section {
     display: block;
     border-radius: 16px;
 }
+
+/* ===== Announcement Bar (Ads Management) ===== */
+.announce-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1001;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: linear-gradient(135deg, #1a1a1a, #3a3a3a, #5a7a90, #3a3a3a, #1a1a1a);
+    background-size: 300% 300%;
+    animation: announceShift 12s ease infinite;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 0 16px;
+    text-align: center;
+    transition: opacity 0.2s ease;
+}
+.announce-bar:hover { opacity: 0.92; }
+@keyframes announceShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+.announce-tag {
+    background: #ffffff;
+    color: #1a1a1a;
+    font-weight: 800;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    padding: 3px 9px;
+    border-radius: 999px;
+    flex: 0 0 auto;
+}
+.announce-text {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.announce-arrow { font-weight: 800; flex: 0 0 auto; }
+
+/* push nav below the announcement bar */
+.nav { top: 44px; }
+/* clear the extra 44px so hero content isn't hidden */
+.hero { padding-top: 164px; }
+
+@media (max-width: 600px) {
+    .announce-text { font-size: 12px; }
+    .announce-tag { font-size: 10px; padding: 2px 7px; }
+}
