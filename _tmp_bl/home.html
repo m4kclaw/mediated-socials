@@ -33,15 +33,20 @@
 </style>
 <script>
 (function(){
+  function showAll(){document.querySelectorAll('.bl-reveal').forEach(function(e){e.classList.add('bl-in')});}
   function reveal(){
     var els=document.querySelectorAll('.bl-reveal');
-    if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('bl-in')});return;}
-    var io=new IntersectionObserver(function(ents){ents.forEach(function(en){if(en.isIntersecting){en.target.classList.add('bl-in');io.unobserve(en.target);}})},{threshold:.12});
+    if(!('IntersectionObserver' in window)){showAll();return;}
+    var io=new IntersectionObserver(function(ents){ents.forEach(function(en){if(en.isIntersecting){en.target.classList.add('bl-in');io.unobserve(en.target);}})},{threshold:.08,rootMargin:'0px 0px -5% 0px'});
     els.forEach(function(e){io.observe(e)});
+    // Safety net: never leave content hidden. Force-reveal anything still hidden after 2.5s.
+    setTimeout(showAll,2500);
   }
   if(document.readyState!=='loading')reveal();else document.addEventListener('DOMContentLoaded',reveal);
+  window.addEventListener('load',function(){setTimeout(showAll,3000);});
 })();
 </script>
+<noscript><style>.bl-reveal{opacity:1!important;transform:none!important;}</style></noscript>
 <!-- /wp:html -->
 
 <!-- wp:group {"align":"full","className":"bl-hero","style":{"spacing":{"padding":{"top":"90px","bottom":"96px","left":"24px","right":"24px"}}},"layout":{"type":"constrained","contentSize":"1140px"}} -->
