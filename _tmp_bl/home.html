@@ -1,0 +1,201 @@
+<!-- wp:html -->
+<style id="bl-anim">
+:root{--bl-navy:#2d4a63;--bl-steel:#5b7f9e;--bl-sage:#7a9b8e;--bl-light:#f5f6f8;--bl-ink:#1f2d3a;}
+.bl-reveal{opacity:0;transform:translateY(34px);transition:opacity .8s cubic-bezier(.16,.8,.3,1),transform .8s cubic-bezier(.16,.8,.3,1);}
+.bl-reveal.bl-in{opacity:1;transform:none;}
+.bl-reveal.d1{transition-delay:.08s}.bl-reveal.d2{transition-delay:.16s}.bl-reveal.d3{transition-delay:.24s}.bl-reveal.d4{transition-delay:.32s}
+.bl-hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#243c51 0%,#2d4a63 45%,#3d6180 100%);}
+.bl-hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 30%,rgba(122,155,142,.28),transparent 42%),radial-gradient(circle at 15% 80%,rgba(91,127,158,.35),transparent 45%);pointer-events:none;}
+.bl-hero-logo{filter:drop-shadow(0 8px 28px rgba(0,0,0,.35));animation:bl-float 6s ease-in-out infinite;}
+@keyframes bl-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+.bl-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(6px);padding:9px 18px;border-radius:999px;color:#eaf1f6;font-size:14px;font-weight:600;letter-spacing:.3px;}
+.bl-stars{color:#f5c451;letter-spacing:2px;font-size:18px;}
+.bl-btn-primary a,.bl-btn-primary .wp-block-button__link{background:linear-gradient(135deg,#7a9b8e,#5b7f9e)!important;border:none!important;box-shadow:0 10px 30px rgba(45,74,99,.35);transition:transform .3s,box-shadow .3s;}
+.bl-btn-primary a:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(45,74,99,.45);}
+.bl-trust{background:var(--bl-navy);}
+.bl-trust .bl-stat{text-align:center;color:#eaf1f6;}
+.bl-trust .bl-stat .n{font-size:34px;font-weight:800;color:#fff;display:block;line-height:1;}
+.bl-trust .bl-stat .l{font-size:13px;letter-spacing:1px;text-transform:uppercase;color:#9fb6c7;margin-top:8px;display:block;}
+.bl-card{background:#fff;border:1px solid #e4e9ee;border-radius:16px;padding:34px 28px;height:100%;transition:transform .35s,box-shadow .35s,border-color .35s;}
+.bl-card:hover{transform:translateY(-8px);box-shadow:0 22px 50px rgba(45,74,99,.14);border-color:var(--bl-sage);}
+.bl-card .ic{font-size:30px;margin-bottom:14px;}
+.bl-section-k{color:var(--bl-steel);font-weight:700;letter-spacing:2.5px;text-transform:uppercase;font-size:13px;}
+.bl-disclaimer{background:#eef2f5;border-left:4px solid var(--bl-steel);border-radius:8px;}
+.woocommerce ul.products li.product:hover{transform:translateY(-6px);transition:transform .35s;}
+.woocommerce ul.products li.product{transition:transform .35s;}
+.bl-faq details{background:#fff;border:1px solid #e4e9ee;border-radius:12px;padding:4px 22px;margin-bottom:12px;transition:border-color .3s;}
+.bl-faq details[open]{border-color:var(--bl-sage);}
+.bl-faq summary{cursor:pointer;font-weight:700;color:var(--bl-navy);padding:16px 0;list-style:none;font-size:17px;}
+.bl-faq summary::-webkit-details-marker{display:none;}
+.bl-faq summary:after{content:"+";float:right;color:var(--bl-steel);font-size:22px;line-height:1;}
+.bl-faq details[open] summary:after{content:"\2212";}
+.bl-faq p{padding:0 0 16px;color:#52606d;margin:0;}
+</style>
+<script>
+(function(){
+  function reveal(){
+    var els=document.querySelectorAll('.bl-reveal');
+    if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('bl-in')});return;}
+    var io=new IntersectionObserver(function(ents){ents.forEach(function(en){if(en.isIntersecting){en.target.classList.add('bl-in');io.unobserve(en.target);}})},{threshold:.12});
+    els.forEach(function(e){io.observe(e)});
+  }
+  if(document.readyState!=='loading')reveal();else document.addEventListener('DOMContentLoaded',reveal);
+})();
+</script>
+<!-- /wp:html -->
+
+<!-- wp:group {"align":"full","className":"bl-hero","style":{"spacing":{"padding":{"top":"90px","bottom":"96px","left":"24px","right":"24px"}}},"layout":{"type":"constrained","contentSize":"1140px"}} -->
+<div class="wp-block-group alignfull bl-hero" style="padding-top:90px;padding-right:24px;padding-bottom:96px;padding-left:24px">
+<!-- wp:columns {"verticalAlignment":"center","align":"wide","style":{"spacing":{"blockGap":{"left":"56px"}}}} -->
+<div class="wp-block-columns alignwide are-vertically-aligned-center">
+<!-- wp:column {"verticalAlignment":"center","width":"56%"} -->
+<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:56%">
+<!-- wp:paragraph {"className":"bl-reveal"} -->
+<p class="bl-reveal"><span class="bl-badge"><span class="bl-stars">★★★★★</span> Australia's Trusted Peptide Supplier</span></p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":1,"className":"bl-reveal d1","style":{"typography":{"fontSize":"54px","fontWeight":"800","lineHeight":"1.08"},"color":{"text":"#ffffff"}}} -->
+<h1 class="bl-reveal d1 has-text-color" style="color:#ffffff;font-size:54px;font-weight:800;line-height:1.08">Research-Grade Peptides,<br>Engineered for Purity.</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"className":"bl-reveal d2","style":{"typography":{"fontSize":"19px","lineHeight":"1.6"},"color":{"text":"#d4dfe8"}}} -->
+<p class="bl-reveal d2 has-text-color" style="color:#d4dfe8;font-size:19px;line-height:1.6">Body Labs supplies Australian researchers with high-purity peptides and laboratory essentials. Every batch is independently tested, carefully handled, and dispatched fast from within Australia.</p>
+<!-- /wp:paragraph -->
+<!-- wp:buttons {"className":"bl-reveal d3","style":{"spacing":{"blockGap":"16px","margin":{"top":"30px"}}}} -->
+<div class="wp-block-buttons bl-reveal d3" style="margin-top:30px">
+<!-- wp:button {"className":"bl-btn-primary","style":{"typography":{"fontWeight":"700"},"spacing":{"padding":{"left":"34px","right":"34px","top":"16px","bottom":"16px"}},"border":{"radius":"10px"}}} -->
+<div class="wp-block-button bl-btn-primary"><a class="wp-block-button__link wp-element-button" href="/shop" style="border-radius:10px;padding-top:16px;padding-right:34px;padding-bottom:16px;padding-left:34px;font-weight:700">Shop Peptides</a></div>
+<!-- /wp:button -->
+<!-- wp:button {"className":"is-style-outline","style":{"typography":{"fontWeight":"700"},"spacing":{"padding":{"left":"34px","right":"34px","top":"16px","bottom":"16px"}},"border":{"radius":"10px","color":"#ffffff","width":"1px"},"color":{"text":"#ffffff"}}} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button has-text-color" href="/about" style="border-color:#ffffff;border-width:1px;border-radius:10px;color:#ffffff;padding-top:16px;padding-right:34px;padding-bottom:16px;padding-left:34px;font-weight:700">Why Body Labs</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:column -->
+<!-- wp:column {"verticalAlignment":"center","width":"44%"} -->
+<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:44%">
+<!-- wp:image {"id":68,"sizeSlug":"large","align":"center","className":"bl-hero-logo bl-reveal d2","style":{"color":{}}} -->
+<figure class="wp-block-image aligncenter size-large bl-hero-logo bl-reveal d2"><img src="https://bodylabs.space/wp-content/uploads/2026/12/bodylabs_logo_transparent.png" alt="Body Labs" class="wp-image-68"/></figure>
+<!-- /wp:image -->
+</div>
+<!-- /wp:column -->
+</div>
+<!-- /wp:columns -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","className":"bl-trust","style":{"spacing":{"padding":{"top":"44px","bottom":"44px","left":"24px","right":"24px"}}},"layout":{"type":"constrained","contentSize":"1140px"}} -->
+<div class="wp-block-group alignfull bl-trust" style="padding-top:44px;padding-right:24px;padding-bottom:44px;padding-left:24px">
+<!-- wp:columns {"align":"wide","className":"bl-reveal"} -->
+<div class="wp-block-columns alignwide bl-reveal">
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:html --><div class="bl-stat"><span class="n">99%+</span><span class="l">Verified Purity</span></div><!-- /wp:html --></div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:html --><div class="bl-stat"><span class="n">Tested</span><span class="l">Independently Lab-Tested</span></div><!-- /wp:html --></div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:html --><div class="bl-stat"><span class="n">24h</span><span class="l">Fast AU Dispatch</span></div><!-- /wp:html --></div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:html --><div class="bl-stat"><span class="n">★★★★★</span><span class="l">5-Star Rated Service</span></div><!-- /wp:html --></div>
+<!-- /wp:column -->
+</div>
+<!-- /wp:columns -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"80px","bottom":"70px","left":"24px","right":"24px"}},"color":{"background":"#ffffff"}},"layout":{"type":"constrained","contentSize":"1140px"}} -->
+<div class="wp-block-group alignfull has-background" style="background-color:#ffffff;padding-top:80px;padding-right:24px;padding-bottom:70px;padding-left:24px">
+<!-- wp:paragraph {"align":"center","className":"bl-section-k bl-reveal"} -->
+<p class="has-text-align-center bl-section-k bl-reveal">Our Range</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"textAlign":"center","className":"bl-reveal d1","style":{"typography":{"fontSize":"38px","fontWeight":"800"},"color":{"text":"#2d4a63"}}} -->
+<h2 class="has-text-align-center bl-reveal d1 has-text-color" style="color:#2d4a63;font-size:38px;font-weight:800">Featured Research Products</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"align":"center","className":"bl-reveal d2","style":{"color":{"text":"#52606d"},"spacing":{"margin":{"bottom":"44px"}}}} -->
+<p class="has-text-align-center bl-reveal d2 has-text-color" style="color:#52606d;margin-bottom:44px">Explore our most requested peptides and laboratory supplies, each held to the same purity standard.</p>
+<!-- /wp:paragraph -->
+<!-- wp:shortcode -->
+[products limit="8" columns="4" orderby="date"]
+<!-- /wp:shortcode -->
+<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"},"style":{"spacing":{"margin":{"top":"40px"}}}} -->
+<div class="wp-block-buttons" style="margin-top:40px">
+<!-- wp:button {"className":"bl-btn-primary","style":{"border":{"radius":"10px"},"spacing":{"padding":{"left":"38px","right":"38px","top":"15px","bottom":"15px"}}}} -->
+<div class="wp-block-button bl-btn-primary"><a class="wp-block-button__link wp-element-button" href="/shop" style="border-radius:10px;padding-top:15px;padding-right:38px;padding-bottom:15px;padding-left:38px">View Full Catalogue</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"80px","bottom":"80px","left":"24px","right":"24px"}},"color":{"background":"#f5f6f8"}},"layout":{"type":"constrained","contentSize":"1140px"}} -->
+<div class="wp-block-group alignfull has-background" style="background-color:#f5f6f8;padding-top:80px;padding-right:24px;padding-bottom:80px;padding-left:24px">
+<!-- wp:paragraph {"align":"center","className":"bl-section-k bl-reveal"} -->
+<p class="has-text-align-center bl-section-k bl-reveal">Why Body Labs</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"textAlign":"center","className":"bl-reveal d1","style":{"typography":{"fontSize":"38px","fontWeight":"800"},"color":{"text":"#2d4a63"},"spacing":{"margin":{"bottom":"46px"}}}} -->
+<h2 class="has-text-align-center bl-reveal d1 has-text-color" style="color:#2d4a63;font-size:38px;font-weight:800;margin-bottom:46px">The Standard Researchers Rely On</h2>
+<!-- /wp:heading -->
+<!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"left":"26px"}}}} -->
+<div class="wp-block-columns alignwide">
+<!-- wp:column {"className":"bl-reveal"} -->
+<div class="wp-block-column bl-reveal"><!-- wp:html --><div class="bl-card"><div class="ic">🧪</div><h3 style="color:#2d4a63;font-size:20px;margin:0 0 10px">Independently Tested</h3><p style="color:#52606d;margin:0;line-height:1.6">Every batch is verified for purity and identity so you know exactly what you are working with.</p></div><!-- /wp:html --></div>
+<!-- /wp:column -->
+<!-- wp:column {"className":"bl-reveal d1"} -->
+<div class="wp-block-column bl-reveal d1"><!-- wp:html --><div class="bl-card"><div class="ic">🇦🇺</div><h3 style="color:#2d4a63;font-size:20px;margin:0 0 10px">Shipped From Australia</h3><p style="color:#52606d;margin:0;line-height:1.6">Local dispatch means faster delivery, no customs delays, and reliable tracking on every order.</p></div><!-- /wp:html --></div>
+<!-- /wp:column -->
+<!-- wp:column {"className":"bl-reveal d2"} -->
+<div class="wp-block-column bl-reveal d2"><!-- wp:html --><div class="bl-card"><div class="ic">❄️</div><h3 style="color:#2d4a63;font-size:20px;margin:0 0 10px">Handled With Care</h3><p style="color:#52606d;margin:0;line-height:1.6">Temperature-aware storage and careful packaging protect the integrity of every compound we ship.</p></div><!-- /wp:html --></div>
+<!-- /wp:column -->
+<!-- wp:column {"className":"bl-reveal d3"} -->
+<div class="wp-block-column bl-reveal d3"><!-- wp:html --><div class="bl-card"><div class="ic">💬</div><h3 style="color:#2d4a63;font-size:20px;margin:0 0 10px">Real Support</h3><p style="color:#52606d;margin:0;line-height:1.6">A knowledgeable Australian team on hand to help with product questions and order support.</p></div><!-- /wp:html --></div>
+<!-- /wp:column -->
+</div>
+<!-- /wp:columns -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"80px","bottom":"80px","left":"24px","right":"24px"}},"color":{"background":"#ffffff"}},"layout":{"type":"constrained","contentSize":"900px"}} -->
+<div class="wp-block-group alignfull has-background" style="background-color:#ffffff;padding-top:80px;padding-right:24px;padding-bottom:80px;padding-left:24px">
+<!-- wp:paragraph {"align":"center","className":"bl-section-k bl-reveal"} -->
+<p class="has-text-align-center bl-section-k bl-reveal">Questions</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"textAlign":"center","className":"bl-reveal d1","style":{"typography":{"fontSize":"36px","fontWeight":"800"},"color":{"text":"#2d4a63"},"spacing":{"margin":{"bottom":"40px"}}}} -->
+<h2 class="has-text-align-center bl-reveal d1 has-text-color" style="color:#2d4a63;font-size:36px;font-weight:800;margin-bottom:40px">Frequently Asked</h2>
+<!-- /wp:heading -->
+<!-- wp:html -->
+<div class="bl-faq bl-reveal d2">
+<details open><summary>Are your products for research use only?</summary><p>Yes. All products supplied by Body Labs are sold strictly for laboratory and research purposes only. They are not for human or animal consumption, and not for use as a drug, food, or cosmetic.</p></details>
+<details><summary>How do you verify purity?</summary><p>Our products are independently tested so you can order with confidence in their identity and purity.</p></details>
+<details><summary>Where do you ship from and how long does it take?</summary><p>We dispatch from within Australia, typically within 24 hours of your order being placed, with tracking provided.</p></details>
+<details><summary>How should products be stored?</summary><p>Storage guidance is provided per product. Many peptides are best kept cool and away from light to preserve integrity.</p></details>
+</div>
+<!-- /wp:html -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","className":"bl-hero","style":{"spacing":{"padding":{"top":"76px","bottom":"76px","left":"24px","right":"24px"}}},"layout":{"type":"constrained","contentSize":"860px"}} -->
+<div class="wp-block-group alignfull bl-hero" style="padding-top:76px;padding-right:24px;padding-bottom:76px;padding-left:24px">
+<!-- wp:heading {"textAlign":"center","className":"bl-reveal","style":{"typography":{"fontSize":"40px","fontWeight":"800"},"color":{"text":"#ffffff"}}} -->
+<h2 class="has-text-align-center bl-reveal has-text-color" style="color:#ffffff;font-size:40px;font-weight:800">Order From Australia's Trusted Peptide Supplier</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"align":"center","className":"bl-reveal d1","style":{"color":{"text":"#d4dfe8"},"typography":{"fontSize":"18px"},"spacing":{"margin":{"top":"14px","bottom":"28px"}}}} -->
+<p class="has-text-align-center bl-reveal d1 has-text-color" style="color:#d4dfe8;font-size:18px;margin-top:14px;margin-bottom:28px">High-purity peptides, independently tested and dispatched fast. Join the Australian researchers who choose Body Labs.</p>
+<!-- /wp:paragraph -->
+<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"},"className":"bl-reveal d2"} -->
+<div class="wp-block-buttons bl-reveal d2">
+<!-- wp:button {"className":"bl-btn-primary","style":{"border":{"radius":"10px"},"spacing":{"padding":{"left":"40px","right":"40px","top":"17px","bottom":"17px"}},"typography":{"fontWeight":"700","fontSize":"17px"}}} -->
+<div class="wp-block-button bl-btn-primary"><a class="wp-block-button__link wp-element-button" href="/shop" style="border-radius:10px;padding-top:17px;padding-right:40px;padding-bottom:17px;padding-left:40px;font-size:17px;font-weight:700">Shop Now</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","className":"bl-disclaimer","style":{"spacing":{"padding":{"top":"22px","bottom":"22px","left":"28px","right":"28px"}}},"layout":{"type":"constrained","contentSize":"1140px"}} -->
+<div class="wp-block-group alignfull bl-disclaimer" style="padding-top:22px;padding-right:28px;padding-bottom:22px;padding-left:28px">
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"13px","lineHeight":"1.6"},"color":{"text":"#52606d"}}} -->
+<p class="has-text-color" style="color:#52606d;font-size:13px;line-height:1.6"><strong>Research Use Only.</strong> All products supplied by Body Labs are intended strictly for laboratory research purposes. They are not intended for human or veterinary use, nor for use as a drug, food, cosmetic, or any form of consumption. By purchasing, you confirm you are a qualified researcher and accept full responsibility for lawful handling and use.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
